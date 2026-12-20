@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="856.8pt" height="326.736pt" viewBox="0 0 856.8 326.736" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T12:51:12.126833</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 326.736 
+L 856.8 326.736 
+L 856.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.75 132.936852 
+L 55.71 132.936852 
+Q 57.096 132.936852 57.096 131.854071 
+L 57.096 101.175295 
+Q 57.096 100.092514 55.71 100.092514 
+L 18.75 100.092514 
+Q 17.364 100.092514 17.364 101.175295 
+L 17.364 131.854071 
+Q 17.364 132.936852 18.75 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #ede9fe; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 59.406 132.936852 
+L 96.366 132.936852 
+Q 97.752 132.936852 97.752 131.854071 
+L 97.752 101.175295 
+Q 97.752 100.092514 96.366 100.092514 
+L 59.406 100.092514 
+Q 58.02 100.092514 58.02 101.175295 
+L 58.02 131.854071 
+Q 58.02 132.936852 59.406 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #dbeafe; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 100.062 132.936852 
+L 137.022 132.936852 
+Q 138.408 132.936852 138.408 131.854071 
+L 138.408 101.175295 
+Q 138.408 100.092514 137.022 100.092514 
+L 100.062 100.092514 
+Q 98.676 100.092514 98.676 101.175295 
+L 98.676 131.854071 
+Q 98.676 132.936852 100.062 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #dbeafe; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 140.718 132.936852 
+L 177.678 132.936852 
+Q 179.064 132.936852 179.064 131.854071 
+L 179.064 101.175295 
+Q 179.064 100.092514 177.678 100.092514 
+L 140.718 100.092514 
+Q 139.332 100.092514 139.332 101.175295 
+L 139.332 131.854071 
+Q 139.332 132.936852 140.718 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #fee2e2; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 181.374 132.936852 
+L 218.334 132.936852 
+Q 219.72 132.936852 219.72 131.854071 
+L 219.72 101.175295 
+Q 219.72 100.092514 218.334 100.092514 
+L 181.374 100.092514 
+Q 179.988 100.092514 179.988 101.175295 
+L 179.988 131.854071 
+Q 179.988 132.936852 181.374 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #dbeafe; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 222.03 132.936852 
+L 258.99 132.936852 
+Q 260.376 132.936852 260.376 131.854071 
+L 260.376 101.175295 
+Q 260.376 100.092514 258.99 100.092514 
+L 222.03 100.092514 
+Q 220.644 100.092514 220.644 101.175295 
+L 220.644 131.854071 
+Q 220.644 132.936852 222.03 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #dbeafe; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 262.686 132.936852 
+L 299.646 132.936852 
+Q 301.032 132.936852 301.032 131.854071 
+L 301.032 101.175295 
+Q 301.032 100.092514 299.646 100.092514 
+L 262.686 100.092514 
+Q 261.3 100.092514 261.3 101.175295 
+L 261.3 131.854071 
+Q 261.3 132.936852 262.686 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #dbeafe; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 303.342 132.936852 
+L 340.302 132.936852 
+Q 341.688 132.936852 341.688 131.854071 
+L 341.688 101.175295 
+Q 341.688 100.092514 340.302 100.092514 
+L 303.342 100.092514 
+Q 301.956 100.092514 301.956 101.175295 
+L 301.956 131.854071 
+Q 301.956 132.936852 303.342 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #fef9c3; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 343.998 132.936852 
+L 380.958 132.936852 
+Q 382.344 132.936852 382.344 131.854071 
+L 382.344 101.175295 
+Q 382.344 100.092514 380.958 100.092514 
+L 343.998 100.092514 
+Q 342.612 100.092514 342.612 101.175295 
+L 342.612 131.854071 
+Q 342.612 132.936852 343.998 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #dcfce7; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 384.654 132.936852 
+L 421.614 132.936852 
+Q 423 132.936852 423 131.854071 
+L 423 101.175295 
+Q 423 100.092514 421.614 100.092514 
+L 384.654 100.092514 
+Q 383.268 100.092514 383.268 101.175295 
+L 383.268 131.854071 
+Q 383.268 132.936852 384.654 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #dcfce7; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 425.31 132.936852 
+L 462.27 132.936852 
+Q 463.656 132.936852 463.656 131.854071 
+L 463.656 101.175295 
+Q 463.656 100.092514 462.27 100.092514 
+L 425.31 100.092514 
+Q 423.924 100.092514 423.924 101.175295 
+L 423.924 131.854071 
+Q 423.924 132.936852 425.31 132.936852 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #dcfce7; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 108.84 208.731477 
+L 367.56 208.731477 
+Q 371.256 208.731477 371.256 205.844062 
+L 371.256 160.728214 
+Q 371.256 157.8408 367.56 157.8408 
+L 108.84 157.8408 
+Q 105.144 157.8408 105.144 160.728214 
+L 105.144 205.844062 
+Q 105.144 208.731477 108.84 208.731477 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #eff6ff; stroke: #2563eb; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 62.64 280.19498 
+L 256.68 280.19498 
+Q 259.452 280.19498 259.452 278.02942 
+L 259.452 240.132107 
+Q 259.452 237.966546 256.68 237.966546 
+L 62.64 237.966546 
+Q 59.868 237.966546 59.868 240.132107 
+L 59.868 278.02942 
+Q 59.868 280.19498 62.64 280.19498 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #fff1f2; stroke: #dc2626; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 275.16 280.19498 
+L 455.34 280.19498 
+Q 458.112 280.19498 458.112 278.02942 
+L 458.112 240.132107 
+Q 458.112 237.966546 455.34 237.966546 
+L 275.16 237.966546 
+Q 272.388 237.966546 272.388 240.132107 
+L 272.388 278.02942 
+Q 272.388 280.19498 275.16 280.19498 
+z
+" clip-path="url(#p162ea10b57)" style="fill: #f5f3ff; stroke: #7c3aed; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font: 700 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="37.23" y="119.755732" transform="rotate(-0 37.23 119.755732)">[CLS]</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="77.886" y="119.67124" transform="rotate(-0 77.886 119.67124)">我</text>
+   </g>
+   <g id="text_3">
+    <text style="font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="118.542" y="119.67124" transform="rotate(-0 118.542 119.67124)">爱</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 700 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="159.198" y="119.755732" transform="rotate(-0 159.198 119.755732)">[MASK]</text>
+   </g>
+   <g id="text_5">
+    <text style="font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="199.854" y="119.67124" transform="rotate(-0 199.854 119.67124)">然</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="240.51" y="119.67124" transform="rotate(-0 240.51 119.67124)">语</text>
+   </g>
+   <g id="text_7">
+    <text style="font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="281.166" y="119.67124" transform="rotate(-0 281.166 119.67124)">言</text>
+   </g>
+   <g id="text_8">
+    <text style="font: 700 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="321.822" y="119.755732" transform="rotate(-0 321.822 119.755732)">[SEP]</text>
+   </g>
+   <g id="text_9">
+    <text style="font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="362.478" y="119.67124" transform="rotate(-0 362.478 119.67124)">它</text>
+   </g>
+   <g id="text_10">
+    <text style="font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="403.134" y="119.67124" transform="rotate(-0 403.134 119.67124)">很</text>
+   </g>
+   <g id="text_11">
+    <text style="font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="443.79" y="119.67124" transform="rotate(-0 443.79 119.67124)">强</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 238.2 137.464914 
+Q 238.2 145.389507 238.2 151.078031 
+" style="fill: none; stroke: #334155; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 240.2 147.078031 
+L 238.2 151.078031 
+L 236.2 147.078031 
+" style="fill: none; stroke: #334155; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="fill: #1e3a8a; font: 700 13px 'Noto Sans CJK JP'; text-anchor: middle" x="238.2" y="176.96992" transform="rotate(-0 238.2 176.96992)">双向 Transformer 编码器 × L 层</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #334155; font: 11px 'Noto Sans CJK JP'; text-anchor: middle" x="238.2" y="195.016259" transform="rotate(-0 238.2 195.016259)">每个词都能看到左右全部上下文</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 199.590967 210.580566 
+Q 182.762007 222.084396 167.594438 232.452543 
+" style="fill: none; stroke: #dc2626; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 172.025299 231.846345 
+L 167.594438 232.452543 
+L 169.767996 228.544136 
+" style="fill: none; stroke: #dc2626; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 286.217095 210.281409 
+Q 312.11705 222.084423 336.185735 233.0529 
+" style="fill: none; stroke: #7c3aed; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 333.375246 229.574229 
+L 336.185735 233.0529 
+L 331.716505 233.214089 
+" style="fill: none; stroke: #7c3aed; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font: 700 11.5px 'Noto Sans CJK JP'; text-anchor: middle" x="159.66" y="252.764545" transform="rotate(-0 159.66 252.764545)">MLM：预测被盖住的词</text>
+   </g>
+   <g id="text_15">
+    <text style="font: 11px 'Noto Sans CJK JP'; text-anchor: middle" x="159.66" y="268.284396" transform="rotate(-0 159.66 268.284396)">[MASK] → “自”</text>
+   </g>
+   <g id="text_16">
+    <text style="font: 700 11.5px 'Noto Sans CJK JP'; text-anchor: middle" x="365.25" y="252.764545" transform="rotate(-0 365.25 252.764545)">NSP：两句是否相邻</text>
+   </g>
+   <g id="text_17">
+    <text style="font: 11px 'Noto Sans CJK JP'; text-anchor: middle" x="365.25" y="268.284396" transform="rotate(-0 365.25 268.284396)">[CLS] → 是 / 否</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #475569; font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="238.2" y="303.294295" transform="rotate(-0 238.2 303.294295)">随机盖住 15% 的词（80% [MASK] / 10% 随机词 / 10% 不变）</text>
+   </g>
+   <g id="text_19">
+    <text style="font: 700 13px 'Noto Sans CJK JP'; text-anchor: middle" x="238.2" y="60.88725" transform="rotate(-0 238.2 60.88725)">预训练：完形填空（MLM）+ 下一句预测（NSP）</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_19">
+    <path d="M 502.176 141.960021 
+L 827.424 141.960021 
+Q 830.3808 141.960021 830.3808 139.072607 
+L 830.3808 86.738223 
+Q 830.3808 83.850809 827.424 83.850809 
+L 502.176 83.850809 
+Q 499.2192 83.850809 499.2192 86.738223 
+L 499.2192 139.072607 
+Q 499.2192 141.960021 502.176 141.960021 
+z
+" clip-path="url(#p2da384145f)" style="fill: #dbeafe; stroke: #2563eb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 502.176 205.122209 
+L 827.424 205.122209 
+Q 830.3808 205.122209 830.3808 202.234795 
+L 830.3808 149.900411 
+Q 830.3808 147.012996 827.424 147.012996 
+L 502.176 147.012996 
+Q 499.2192 147.012996 499.2192 149.900411 
+L 499.2192 202.234795 
+Q 499.2192 205.122209 502.176 205.122209 
+z
+" clip-path="url(#p2da384145f)" style="fill: #dcfce7; stroke: #16a34a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 502.176 268.284396 
+L 827.424 268.284396 
+Q 830.3808 268.284396 830.3808 265.396982 
+L 830.3808 213.062598 
+Q 830.3808 210.175184 827.424 210.175184 
+L 502.176 210.175184 
+Q 499.2192 210.175184 499.2192 213.062598 
+L 499.2192 265.396982 
+Q 499.2192 268.284396 502.176 268.284396 
+z
+" clip-path="url(#p2da384145f)" style="fill: #fef9c3; stroke: #ca8a04; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_20">
+    <text style="font: 700 12.5px 'Noto Sans CJK JP'; text-anchor: middle" x="664.8" y="102.258075" transform="rotate(-0 664.8 102.258075)">句子分类（情感 / 推理）</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #334155; font: 11px 'Noto Sans CJK JP'; text-anchor: middle" x="664.8" y="122.830902" transform="rotate(-0 664.8 122.830902)">[CLS] 向量 → 分类</text>
+   </g>
+   <g id="text_22">
+    <text style="font: 700 12.5px 'Noto Sans CJK JP'; text-anchor: middle" x="664.8" y="165.420262" transform="rotate(-0 664.8 165.420262)">问答 SQuAD（抽取答案片段）</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #334155; font: 11px 'Noto Sans CJK JP'; text-anchor: middle" x="664.8" y="185.993089" transform="rotate(-0 664.8 185.993089)">每个词 → 起止位置</text>
+   </g>
+   <g id="text_24">
+    <text style="font: 700 12.5px 'Noto Sans CJK JP'; text-anchor: middle" x="664.8" y="228.58245" transform="rotate(-0 664.8 228.58245)">序列标注（命名实体识别）</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #334155; font: 11px 'Noto Sans CJK JP'; text-anchor: middle" x="664.8" y="249.155277" transform="rotate(-0 664.8 249.155277)">每个词 → 标签</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #475569; font: 10.5px 'Noto Sans CJK JP'; text-anchor: middle" x="664.8" y="306.903562" transform="rotate(-0 664.8 306.903562)">预训练权重初始化，全部参数在下游数据上微调</text>
+   </g>
+   <g id="text_27">
+    <text style="font: 700 13px 'Noto Sans CJK JP'; text-anchor: middle" x="664.8" y="60.88725" transform="rotate(-0 664.8 60.88725)">微调：同一模型，加个小输出层</text>
+   </g>
+  </g>
+  <g id="text_28">
+   <text style="font: 700 14px 'Noto Sans CJK JP'; text-anchor: middle" x="428.4" y="19.24" transform="rotate(-0 428.4 19.24)">BERT：先在无标注文本上预训练，再微调到下游任务（重绘自原论文 Figure 1 思路）</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p162ea10b57">
+   <rect x="7.2" y="66.88725" width="462" height="252.64875"/>
+  </clipPath>
+  <clipPath id="p2da384145f">
+   <rect x="480" y="66.88725" width="369.6" height="252.64875"/>
+  </clipPath>
+ </defs>
+</svg>

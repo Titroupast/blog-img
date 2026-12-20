@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 Q3,3 0,6 Z" fill="#334155"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#fff7ed"/></linearGradient></defs>
+<rect width="1180" height="760" fill="url(#bg)"/>
+<text x="590" y="42" font-size="25" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">注意力怎么算：缩放点积注意力与多头注意力（重绘自原论文 Figure 2）</text>
+<text x="590" y="72" font-size="16" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">左图自下而上读：先用 Q 与 K 算相关性，再按权重汇总 V。右图：同一件事用 h 个头并行做，再拼接。</text>
+<rect x="50" y="100" width="500" height="610" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="620" y="100" width="510" height="610" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="300" y="138" font-size="19" font-weight="700" fill="#1d4ed8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">(a) Scaled Dot-Product Attention</text>
+<text x="875" y="138" font-size="19" font-weight="700" fill="#b45309" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">(b) Multi-Head Attention（原论文 h=8）</text>
+<rect x="130" y="168" width="340" height="64" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="1.6"/>
+<text x="300.0" y="196" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">MatMul：权重 × V</text>
+<text x="300.0" y="219" font-size="14" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">得到融合上下文的新表示</text>
+<line x1="300" y1="232" x2="300" y2="242" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="130" y="246" width="340" height="64" rx="10" fill="#e0e7ff" stroke="#334155" stroke-width="1.6"/>
+<text x="300.0" y="274" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">SoftMax</text>
+<text x="300.0" y="297" font-size="14" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">把分数变成和为 1 的权重</text>
+<line x1="300" y1="310" x2="300" y2="320" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="130" y="324" width="340" height="64" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.6"/>
+<text x="300.0" y="352" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Mask（可选）</text>
+<text x="300.0" y="375" font-size="14" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">遮住未来位置 / 填充位置</text>
+<line x1="300" y1="388" x2="300" y2="398" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="130" y="402" width="340" height="64" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="300.0" y="430" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Scale：除以 √dₖ</text>
+<text x="300.0" y="453" font-size="14" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">防止点积过大、SoftMax 太尖</text>
+<line x1="300" y1="466" x2="300" y2="476" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="130" y="480" width="340" height="64" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="1.6"/>
+<text x="300.0" y="508" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">MatMul：Q × Kᵀ</text>
+<text x="300.0" y="531" font-size="14" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">每个位置与每个位置的相关性</text>
+<line x1="300" y1="544" x2="300" y2="554" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="130" y="610" width="110" height="62" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text x="185" y="638" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Q</text>
+<text x="185" y="660" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Query 查询</text>
+<rect x="270" y="610" width="110" height="62" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text x="325" y="638" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">K</text>
+<text x="325" y="660" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Key 键</text>
+<rect x="410" y="610" width="110" height="62" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text x="465" y="638" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">V</text>
+<text x="465" y="660" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Value 值</text>
+<path d="M185,610 L185,540 L250,540" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M325,610 L325,540 L350,540" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M465,610 L465,232 L475,232" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="300" y="700" font-size="17" font-weight="700" fill="#1d4ed8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">公式：Attention(Q,K,V) = softmax(QKᵀ / √dₖ) V</text>
+<rect x="740" y="168" width="270" height="54" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="1.6"/>
+<text x="875" y="191" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Linear（输出投影 Wᴼ）</text>
+<text x="875" y="211" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">拼回 512 维</text>
+<line x1="875" y1="268" x2="875" y2="224" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="740" y="268" width="270" height="54" rx="10" fill="#e0e7ff" stroke="#334155" stroke-width="1.6"/>
+<text x="875" y="291" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Concat 拼接</text>
+<text x="875" y="311" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">8 头 × 64 维 = 512 维</text>
+<rect x="655" y="370" width="108" height="86" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="709" y="398" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">头 1</text>
+<text x="709" y="420" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Scaled</text>
+<text x="709" y="438" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Dot-Product</text>
+<line x1="709" y1="370" x2="709" y2="340" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="777" y="370" width="108" height="86" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="831" y="398" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">头 2</text>
+<text x="831" y="420" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Scaled</text>
+<text x="831" y="438" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Dot-Product</text>
+<line x1="831" y1="370" x2="831" y2="340" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="899" y="370" width="108" height="86" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="953" y="398" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">头 3</text>
+<text x="953" y="420" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Scaled</text>
+<text x="953" y="438" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Dot-Product</text>
+<line x1="953" y1="370" x2="953" y2="340" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="1021" y="370" width="108" height="86" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="1075" y="398" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">头 8</text>
+<text x="1075" y="420" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Scaled</text>
+<text x="1075" y="438" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Dot-Product</text>
+<line x1="1075" y1="370" x2="1075" y2="340" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="1015" y="425" font-size="24" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">…</text>
+<rect x="700" y="492" width="350" height="44" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text x="875" y="521" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Linear ×8（Wᵠ）</text>
+<rect x="700" y="552" width="350" height="44" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text x="875" y="581" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Linear ×8（Wᴷ）</text>
+<rect x="700" y="612" width="350" height="44" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text x="875" y="641" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Linear ×8（Wᵛ）</text>
+<line x1="709" y1="492" x2="709" y2="460" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="831" y1="492" x2="831" y2="460" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="953" y1="492" x2="953" y2="460" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1075" y1="492" x2="1075" y2="460" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="700" y="700" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Q</text>
+<text x="875" y="700" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">K</text>
+<text x="1050" y="700" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">V</text>
+<path d="M700,685 L700,660 L760,660" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M875,685 L875,660" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M1050,685 L1050,660 L990,660" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+</svg>
