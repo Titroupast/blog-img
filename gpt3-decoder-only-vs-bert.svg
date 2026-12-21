@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="720" viewBox="0 0 1180 720">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 Q3,3 0,6 Z" fill="#334155"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2ff"/></linearGradient></defs>
+<rect width="1180" height="720" fill="url(#bg)"/>
+<text x="590.0" y="44" font-size="27" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">Encoder-only（BERT）vs Decoder-only（GPT-3）：谁能看谁？</text>
+<text x="590.0" y="76" font-size="16" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">格子 = 行位置的 token 能否注意到列位置的 token；绿色可看，灰色被遮住（mask）</text>
+<rect x="60" y="105" width="500" height="470" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="620" y="105" width="500" height="470" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="315" y="147" font-size="20" font-weight="700" fill="#b45309" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">BERT：双向注意力（全可见）</text>
+<text x="315" y="175" font-size="15" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">完形填空 MLM：盖住中间词，看左右猜</text>
+<text x="193.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">我</text>
+<text x="249.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">喜欢</text>
+<text x="305.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">机器</text>
+<text x="361.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">学习</text>
+<text x="417.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">。</text>
+<text x="151" y="239.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">我</text>
+<rect x="165" y="205" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="191.0" y="238.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="221" y="205" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="247.0" y="238.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="277" y="205" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="303.0" y="238.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="333" y="205" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="359.0" y="238.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="389" y="205" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="415.0" y="238.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<text x="151" y="295.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">喜欢</text>
+<rect x="165" y="261" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="191.0" y="294.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="221" y="261" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="247.0" y="294.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="277" y="261" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="303.0" y="294.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="333" y="261" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="359.0" y="294.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="389" y="261" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="415.0" y="294.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<text x="151" y="351.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">机器</text>
+<rect x="165" y="317" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="191.0" y="350.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="221" y="317" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="247.0" y="350.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="277" y="317" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="303.0" y="350.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="333" y="317" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="359.0" y="350.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="389" y="317" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="415.0" y="350.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<text x="151" y="407.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">学习</text>
+<rect x="165" y="373" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="191.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="221" y="373" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="247.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="277" y="373" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="303.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="333" y="373" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="359.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="389" y="373" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="415.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<text x="151" y="463.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">。</text>
+<rect x="165" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="191.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="221" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="247.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="277" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="303.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="333" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="359.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="389" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="415.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<text x="875" y="147" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">GPT-3：因果注意力（下三角）</text>
+<text x="875" y="175" font-size="15" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">预测下一个词：只能看左边，未来遮住</text>
+<text x="753.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">我</text>
+<text x="809.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">喜欢</text>
+<text x="865.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">机器</text>
+<text x="921.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">学习</text>
+<text x="977.0" y="199" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">。</text>
+<text x="711" y="239.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">我</text>
+<rect x="725" y="205" width="52" height="52" rx="7" fill="#15803d"/>
+<text x="751.0" y="238.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="781" y="205" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="807.0" y="238.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<rect x="837" y="205" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="863.0" y="238.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<rect x="893" y="205" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="919.0" y="238.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<rect x="949" y="205" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="975.0" y="238.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<text x="711" y="295.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">喜欢</text>
+<rect x="725" y="261" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="751.0" y="294.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="781" y="261" width="52" height="52" rx="7" fill="#15803d"/>
+<text x="807.0" y="294.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="837" y="261" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="863.0" y="294.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<rect x="893" y="261" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="919.0" y="294.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<rect x="949" y="261" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="975.0" y="294.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<text x="711" y="351.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">机器</text>
+<rect x="725" y="317" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="751.0" y="350.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="781" y="317" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="807.0" y="350.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="837" y="317" width="52" height="52" rx="7" fill="#15803d"/>
+<text x="863.0" y="350.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="893" y="317" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="919.0" y="350.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<rect x="949" y="317" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="975.0" y="350.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<text x="711" y="407.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">学习</text>
+<rect x="725" y="373" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="751.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="781" y="373" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="807.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="837" y="373" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="863.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="893" y="373" width="52" height="52" rx="7" fill="#15803d"/>
+<text x="919.0" y="406.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="949" y="373" width="52" height="52" rx="7" fill="#e2e8f0"/>
+<text x="975.0" y="406.0" font-size="17" font-weight="700" fill="#94a3b8" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✕</text>
+<text x="711" y="463.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="end" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">。</text>
+<rect x="725" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="751.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="781" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="807.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="837" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="863.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="893" y="429" width="52" height="52" rx="7" fill="#22c55e"/>
+<text x="919.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<rect x="949" y="429" width="52" height="52" rx="7" fill="#15803d"/>
+<text x="975.0" y="462.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">✓</text>
+<text x="310" y="530" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">擅长：理解、分类、抽取</text>
+<text x="310" y="558" font-size="15" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">不能直接逐词生成长文本</text>
+<text x="870" y="530" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">擅长：生成、续写、对话</text>
+<text x="870" y="558" font-size="15" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">生成 = 反复预测下一个 token</text>
+<rect x="60" y="600" width="1060" height="85" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="590" y="638" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">一句话：BERT 是「读完整句再答题」的理解模型，GPT 是「边写边想下一步」的生成模型。</text>
+<text x="590" y="666" font-size="15" font-weight="400" fill="#475569" text-anchor="middle" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">今天的聊天大模型几乎都是 GPT 这一支（Decoder-only）。</text>
+</svg>
