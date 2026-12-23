@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="480" viewBox="0 0 1080 480" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="540" y="36" text-anchor="middle" font-size="21" font-weight="bold" fill="#111827">同等训练算力（约 5.76×10²³ FLOPs）：Chinchilla vs Gopher</text>
+<text x="540" y="60" text-anchor="middle" font-size="13" fill="#6b7280">数据来自 Hoffmann et al. (2022)；MMLU 为 5-shot 平均准确率</text>
+<text x="215.0" y="96" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">参数量（B）</text>
+<rect x="105" y="143.8" width="95" height="236.2" fill="#9ca3af" rx="4"/>
+<text x="152" y="133.8" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">280B</text>
+<text x="152" y="404" text-anchor="middle" font-size="13" fill="#374151">Gopher</text>
+<rect x="240" y="320.9" width="95" height="59.1" fill="#dc2626" rx="4"/>
+<text x="287" y="310.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">70B（1/4）</text>
+<text x="287" y="404" text-anchor="middle" font-size="13" fill="#374151">Chinchilla</text>
+<line x1="70" y1="380" x2="360" y2="380" stroke="#9ca3af"/>
+<text x="560.0" y="96" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">训练 token（B）</text>
+<rect x="450" y="329.4" width="95" height="50.6" fill="#9ca3af" rx="4"/>
+<text x="497" y="319.4" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">300B</text>
+<text x="497" y="404" text-anchor="middle" font-size="13" fill="#374151">Gopher</text>
+<rect x="585" y="143.8" width="95" height="236.2" fill="#dc2626" rx="4"/>
+<text x="632" y="133.8" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">1.4T（约 4.7×）</text>
+<text x="632" y="404" text-anchor="middle" font-size="13" fill="#374151">Chinchilla</text>
+<line x1="415" y1="380" x2="705" y2="380" stroke="#9ca3af"/>
+<text x="905.0" y="96" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">MMLU 5-shot（%）</text>
+<rect x="795" y="177.5" width="95" height="202.5" fill="#9ca3af" rx="4"/>
+<text x="842" y="167.5" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">60.0%</text>
+<text x="842" y="404" text-anchor="middle" font-size="13" fill="#374151">Gopher</text>
+<rect x="930" y="151.8" width="95" height="228.2" fill="#dc2626" rx="4"/>
+<text x="977" y="141.8" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">67.6%</text>
+<text x="977" y="404" text-anchor="middle" font-size="13" fill="#374151">Chinchilla</text>
+<line x1="760" y1="380" x2="1050" y2="380" stroke="#9ca3af"/>
+<text x="540" y="458" text-anchor="middle" font-size="13" fill="#374151">每参数 token：Gopher 约 1.1，Chinchilla 约 20 —— 小模型喂饱后全面胜出，推理成本约 1/4</text>
+</svg>
