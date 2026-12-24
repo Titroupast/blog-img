@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="sans-serif">
+<rect width="960" height="520" fill="#ffffff"/>
+<text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#1a1a2e">同一批偏好数据，两种用法：RLHF（上） vs DPO（下）</text>
+<rect x="30" y="60" width="900" height="195" rx="14" fill="#fdf0ec" stroke="#e07a5f" stroke-width="2"/>
+<text x="50" y="90" font-size="18" font-weight="bold" fill="#b34a2e">RLHF：先训裁判，再让选手跟裁判打</text>
+<rect x="50" y="115" width="180" height="78" rx="10" fill="#fff" stroke="#e07a5f"/>
+<text x="140" y="148" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">① 偏好对数据</text>
+<text x="140" y="174" text-anchor="middle" font-size="13" fill="#666">(x, y_w 好, y_l 差)</text>
+<text x="242" y="162" font-size="22" fill="#e07a5f">→</text>
+<rect x="255" y="115" width="180" height="78" rx="10" fill="#fff" stroke="#e07a5f"/>
+<text x="345" y="148" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">② 训练奖励模型 r</text>
+<text x="345" y="174" text-anchor="middle" font-size="13" fill="#666">学着给回答打分</text>
+<text x="447" y="162" font-size="22" fill="#e07a5f">→</text>
+<rect x="460" y="115" width="180" height="78" rx="10" fill="#fff" stroke="#e07a5f"/>
+<text x="550" y="148" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">③ PPO 强化学习</text>
+<text x="550" y="174" text-anchor="middle" font-size="13" fill="#666">采样→打分→更新，循环</text>
+<text x="652" y="162" font-size="22" fill="#e07a5f">→</text>
+<rect x="665" y="115" width="180" height="78" rx="10" fill="#fff" stroke="#e07a5f"/>
+<text x="755" y="148" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">④ 对齐后模型</text>
+<text x="755" y="174" text-anchor="middle" font-size="13" fill="#666">还要防它钻裁判空子</text>
+<text x="50" y="232" font-size="14" fill="#8a4a38">训练时显存里常同时放 4 个模型：策略 π、参考 π_ref、奖励模型、价值模型；采样与调参都不稳定</text>
+<rect x="30" y="285" width="900" height="195" rx="14" fill="#eaf4fb" stroke="#3d7ea6" stroke-width="2"/>
+<text x="50" y="315" font-size="18" font-weight="bold" fill="#245a78">DPO：把裁判的公式代回去，直接训选手</text>
+<rect x="50" y="340" width="180" height="78" rx="10" fill="#fff" stroke="#3d7ea6"/>
+<text x="140" y="373" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">① 偏好对数据</text>
+<text x="140" y="399" text-anchor="middle" font-size="13" fill="#666">(x, y_w 好, y_l 差)</text>
+<text x="242" y="387" font-size="22" fill="#3d7ea6">→</text>
+<rect x="255" y="340" width="180" height="78" rx="10" fill="#fff" stroke="#3d7ea6"/>
+<text x="345" y="373" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">② 一个分类损失</text>
+<text x="345" y="399" text-anchor="middle" font-size="13" fill="#666">让好回答相对概率↑</text>
+<text x="447" y="387" font-size="22" fill="#3d7ea6">→</text>
+<rect x="460" y="340" width="180" height="78" rx="10" fill="#fff" stroke="#3d7ea6"/>
+<text x="550" y="373" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">③ 参考模型 π_ref</text>
+<text x="550" y="399" text-anchor="middle" font-size="13" fill="#666">冻结，只作锚点防跑偏</text>
+<text x="652" y="387" font-size="22" fill="#3d7ea6">→</text>
+<rect x="665" y="340" width="180" height="78" rx="10" fill="#fff" stroke="#3d7ea6"/>
+<text x="755" y="373" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">④ 对齐后模型</text>
+<text x="755" y="399" text-anchor="middle" font-size="13" fill="#666">无采样、无强化学习</text>
+<text x="50" y="457" font-size="14" fill="#2c5a73">只需 2 个模型（策略 + 冻结参考），像普通监督微调一样稳定；奖励藏在策略与参考的概率比里</text>
+</svg>
