@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect width="1240" height="560" fill="#ffffff"/>
+<text x="620.0" y="52" text-anchor="middle" font-size="27" font-weight="700" fill="#22252a">自监督学习发展全景</text>
+<text x="620.0" y="84" text-anchor="middle" font-size="15" fill="#6b7280">出题方式决定学到什么 · 监督信号越接近理解本身，特征越通用</text>
+<line x1="50" y1="118" x2="1194" y2="118" stroke="#c9ced6" stroke-width="2"/>
+<path d="M 1194 118 l -10 -5 v 10 z" fill="#c9ced6"/>
+<circle cx="148.0" cy="118" r="6" fill="#b08968" stroke="#ffffff" stroke-width="2"/>
+<circle cx="384.0" cy="118" r="6" fill="#4a7a8c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="620.0" cy="118" r="6" fill="#6b7f5e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="856.0" cy="118" r="6" fill="#8c6a9e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1092.0" cy="118" r="6" fill="#a05c5c" stroke="#ffffff" stroke-width="2"/>
+<rect x="40" y="150" width="216" height="330" rx="14" fill="#f7f1ea"/>
+<rect x="40" y="150" width="216" height="6" rx="3" fill="#b08968"/>
+<text x="60" y="194" font-size="14" font-weight="700" fill="#b08968" letter-spacing="2">01</text>
+<text x="60" y="228" font-size="23" font-weight="700" fill="#22252a">代理任务</text>
+<text x="60" y="254" font-size="14" fill="#6b7280">2015–2018</text>
+<line x1="60" y1="272" x2="236" y2="272" stroke="#b08968" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="66" cy="297" r="3.5" fill="#b08968"/>
+<text x="80" y="302" font-size="15.5" fill="#2b2f36">拼图 Jigsaw</text>
+<text x="236" y="302" text-anchor="end" font-size="13" fill="#9aa1ab">2016</text>
+<circle cx="66" cy="331" r="3.5" fill="#b08968"/>
+<text x="80" y="336" font-size="15.5" fill="#2b2f36">着色 Colorization</text>
+<text x="236" y="336" text-anchor="end" font-size="13" fill="#9aa1ab">2016</text>
+<circle cx="66" cy="365" r="3.5" fill="#b08968"/>
+<text x="80" y="370" font-size="15.5" fill="#2b2f36">旋转预测</text>
+<text x="236" y="370" text-anchor="end" font-size="13" fill="#9aa1ab">2018</text>
+<text x="60" y="422" font-size="13.5" fill="#555b64">手工出小题目</text>
+<text x="60" y="448" font-size="14.5" font-weight="700" fill="#b08968">学到：低层纹理</text>
+<path d="M 261.0 308.0 l 9 7 l -9 7" fill="none" stroke="#b6bcc6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="276" y="150" width="216" height="330" rx="14" fill="#edf3f6"/>
+<rect x="276" y="150" width="216" height="6" rx="3" fill="#4a7a8c"/>
+<text x="296" y="194" font-size="14" font-weight="700" fill="#4a7a8c" letter-spacing="2">02</text>
+<text x="296" y="228" font-size="23" font-weight="700" fill="#22252a">对比学习</text>
+<text x="296" y="254" font-size="14" fill="#6b7280">2018–2021</text>
+<line x1="296" y1="272" x2="472" y2="272" stroke="#4a7a8c" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="302" cy="297" r="3.5" fill="#4a7a8c"/>
+<text x="316" y="302" font-size="15.5" fill="#2b2f36">MoCo</text>
+<text x="472" y="302" text-anchor="end" font-size="13" fill="#9aa1ab">2020</text>
+<circle cx="302" cy="331" r="3.5" fill="#4a7a8c"/>
+<text x="316" y="336" font-size="15.5" fill="#2b2f36">SimCLR</text>
+<text x="472" y="336" text-anchor="end" font-size="13" fill="#9aa1ab">2020</text>
+<circle cx="302" cy="365" r="3.5" fill="#4a7a8c"/>
+<text x="316" y="370" font-size="15.5" fill="#2b2f36">BYOL</text>
+<text x="472" y="370" text-anchor="end" font-size="13" fill="#9aa1ab">2020</text>
+<circle cx="302" cy="399" r="3.5" fill="#4a7a8c"/>
+<text x="316" y="404" font-size="15.5" fill="#2b2f36">DINO</text>
+<text x="472" y="404" text-anchor="end" font-size="13" fill="#9aa1ab">2021</text>
+<text x="296" y="422" font-size="13.5" fill="#555b64">认出同一张图的两个视图</text>
+<text x="296" y="448" font-size="14.5" font-weight="700" fill="#4a7a8c">学到：不变性</text>
+<path d="M 497.0 308.0 l 9 7 l -9 7" fill="none" stroke="#b6bcc6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="512" y="150" width="216" height="330" rx="14" fill="#f0f3ec"/>
+<rect x="512" y="150" width="216" height="6" rx="3" fill="#6b7f5e"/>
+<text x="532" y="194" font-size="14" font-weight="700" fill="#6b7f5e" letter-spacing="2">03</text>
+<text x="532" y="228" font-size="23" font-weight="700" fill="#22252a">掩码建模</text>
+<text x="532" y="254" font-size="14" fill="#6b7280">2018–2022</text>
+<line x1="532" y1="272" x2="708" y2="272" stroke="#6b7f5e" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="538" cy="297" r="3.5" fill="#6b7f5e"/>
+<text x="552" y="302" font-size="15.5" fill="#2b2f36">BERT</text>
+<text x="708" y="302" text-anchor="end" font-size="13" fill="#9aa1ab">2018</text>
+<circle cx="538" cy="331" r="3.5" fill="#6b7f5e"/>
+<text x="552" y="336" font-size="15.5" fill="#2b2f36">MAE</text>
+<text x="708" y="336" text-anchor="end" font-size="13" fill="#9aa1ab">2022</text>
+<circle cx="538" cy="365" r="3.5" fill="#6b7f5e"/>
+<text x="552" y="370" font-size="15.5" fill="#2b2f36">VideoMAE</text>
+<text x="708" y="370" text-anchor="end" font-size="13" fill="#9aa1ab">2022</text>
+<text x="532" y="422" font-size="13.5" fill="#555b64">补全被遮住的部分</text>
+<text x="532" y="448" font-size="14.5" font-weight="700" fill="#6b7f5e">学到：内容结构</text>
+<path d="M 733.0 308.0 l 9 7 l -9 7" fill="none" stroke="#b6bcc6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="748" y="150" width="216" height="330" rx="14" fill="#f3eff6"/>
+<rect x="748" y="150" width="216" height="6" rx="3" fill="#8c6a9e"/>
+<text x="768" y="194" font-size="14" font-weight="700" fill="#8c6a9e" letter-spacing="2">04</text>
+<text x="768" y="228" font-size="23" font-weight="700" fill="#22252a">图文对齐</text>
+<text x="768" y="254" font-size="14" fill="#6b7280">2021–</text>
+<line x1="768" y1="272" x2="944" y2="272" stroke="#8c6a9e" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="774" cy="297" r="3.5" fill="#8c6a9e"/>
+<text x="788" y="302" font-size="15.5" fill="#2b2f36">CLIP</text>
+<text x="944" y="302" text-anchor="end" font-size="13" fill="#9aa1ab">2021</text>
+<circle cx="774" cy="331" r="3.5" fill="#8c6a9e"/>
+<text x="788" y="336" font-size="15.5" fill="#2b2f36">多模态大模型</text>
+<text x="944" y="336" text-anchor="end" font-size="13" fill="#9aa1ab">2022–</text>
+<text x="768" y="422" font-size="13.5" fill="#555b64">图与文配对匹配</text>
+<text x="768" y="448" font-size="14.5" font-weight="700" fill="#8c6a9e">学到：语言语义</text>
+<path d="M 969.0 308.0 l 9 7 l -9 7" fill="none" stroke="#b6bcc6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="984" y="150" width="216" height="330" rx="14" fill="#f7eeee"/>
+<rect x="984" y="150" width="216" height="6" rx="3" fill="#a05c5c"/>
+<text x="1004" y="194" font-size="14" font-weight="700" fill="#a05c5c" letter-spacing="2">05</text>
+<text x="1004" y="228" font-size="23" font-weight="700" fill="#22252a">融合与放大</text>
+<text x="1004" y="254" font-size="14" fill="#6b7280">2022–今</text>
+<line x1="1004" y1="272" x2="1180" y2="272" stroke="#a05c5c" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="1010" cy="297" r="3.5" fill="#a05c5c"/>
+<text x="1024" y="302" font-size="15.5" fill="#2b2f36">DINOv2</text>
+<text x="1180" y="302" text-anchor="end" font-size="13" fill="#9aa1ab">2023</text>
+<circle cx="1010" cy="331" r="3.5" fill="#a05c5c"/>
+<text x="1024" y="336" font-size="15.5" fill="#2b2f36">I-JEPA</text>
+<text x="1180" y="336" text-anchor="end" font-size="13" fill="#9aa1ab">2023</text>
+<circle cx="1010" cy="365" r="3.5" fill="#a05c5c"/>
+<text x="1024" y="370" font-size="15.5" fill="#2b2f36">LLM 下一个 token</text>
+<text x="1004" y="422" font-size="13.5" fill="#555b64">多目标 + 大数据</text>
+<text x="1004" y="448" font-size="14.5" font-weight="700" fill="#a05c5c">学到：通用表示</text>
+<text x="620.0" y="524" text-anchor="middle" font-size="14" fill="#6b7280">掩码建模与图文对齐是与视觉主线并行发展的两条线，第五阶段正式合流</text>
+</svg>
